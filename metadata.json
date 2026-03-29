@@ -1,0 +1,5 @@
+{
+  "name": "Aegis Cyber Research Suite",
+  "description": "An advanced cybersecurity research platform featuring AI-powered Living-Off-The-Land (LotL) chain analysis and prompt injection vulnerability testing.",
+  "requestFramePermissions": []
+}
